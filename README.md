@@ -37,8 +37,6 @@ Built as a way to make space science more approachable — for curious learners,
 - **Data Sources:** NASA APOD API, aggregated space news sources
 - **Deployment:** Vercel
 
-*(Update this section with your exact backend/API layer, e.g. Node.js/Express for news aggregation, and any additional APIs you're pulling from.)*
-
 ---
 
 ## 🚀 Running Locally
